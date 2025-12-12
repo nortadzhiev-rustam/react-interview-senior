@@ -1,0 +1,19 @@
+* { box-sizing: border-box; }
+body { font-family: system-ui, sans-serif; margin: 0; padding: 16px; background: #f5f5f5; }
+.container { max-width: 800px; margin: 0 auto; background: white; padding: 24px; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); }
+.post { border: 1px solid #e0e0e0; padding: 16px; border-radius: 6px; margin-bottom: 12px; }
+.post.optimistic { opacity: 0.6; }
+.post-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; }
+.post-content { color: #333; line-height: 1.6; }
+button { padding: 10px 16px; font-size: 14px; border: none; border-radius: 4px; cursor: pointer; font-weight: 600; }
+button.primary { background: #007bff; color: white; }
+button.primary:hover { background: #0056b3; }
+button.danger { background: #dc3545; color: white; }
+button.danger:hover { background: #c82333; }
+button:disabled { background: #ccc; cursor: not-allowed; }
+.like-btn { background: #28a745; color: white; }
+.like-btn:hover { background: #218838; }
+.like-btn.liked { background: #6c757d; }
+.error { color: #dc3545; padding: 12px; background: #f8d7da; border-radius: 4px; margin-bottom: 16px; }
+.message { padding: 12px; background: #d1ecf1; border-radius: 4px; margin-bottom: 16px; color: #0c5460; }
+input { width: 100%; padding: 10px; font-size: 16px; border: 1px solid #ddd; border-radius: 4px; margin-bottom: 12px; }
